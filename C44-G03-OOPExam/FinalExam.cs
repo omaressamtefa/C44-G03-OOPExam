@@ -35,7 +35,7 @@ namespace C44_G03_OOPExam
                     Console.WriteLine("Please Enter The answer Id");
                     if (int.TryParse(Console.ReadLine(), out userAnswer))
                     {
-                        if (userAnswer >= 1 && userAnswer <= 3) // Validate against 3 choices
+                        if (userAnswer >= 1 && userAnswer <= 3) 
                         {
                             validInput = true;
                         }
